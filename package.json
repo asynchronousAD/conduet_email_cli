@@ -1,0 +1,18 @@
+{
+  "name": "conduet_email_cli",
+ "version": "1.0.0",
+  "description": "CLI for generating personalized Conduet outbound emails",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.0.0"
+  }
+}
